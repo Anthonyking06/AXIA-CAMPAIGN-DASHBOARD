@@ -1,4 +1,4 @@
-# AXIA-CAMPAIGN-DASHBOARD
+# AXIA-MARKETING-CAMPAIGN
 The campaign achieved strong visibility (242M impressions) and 1M conversions from a total spend of ₦2.42M, with a 9.81% conversion rate and 5.09% CTR.
 
 Household category is the top performer across conversions, ROI, and impressions, while Air Freshener delivers the highest ROI among products. Google Ads drives the most traffic due to higher spend.
